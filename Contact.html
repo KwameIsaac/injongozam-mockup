@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>iNjongozam — Contact</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#0c0d0a;--accent:#c9a24b;--glass-bg:rgba(10,12,8,0.38);--glass-border:rgba(255,255,255,0.22);--glass-blur:18px;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html,body{background:var(--ink);color:#fff;font-family:'Manrope',system-ui,sans-serif;min-height:100vh;}
+  img{display:block;max-width:100%;}
+  a{color:inherit;text-decoration:none;}
+
+  header.nav{
+    position:fixed;top:18px;left:5vw;right:5vw;z-index:50;display:flex;justify-content:space-between;align-items:center;
+    padding:14px 24px;border-radius:20px;background:var(--glass-bg);
+    backdrop-filter:blur(var(--glass-blur)) saturate(160%);-webkit-backdrop-filter:blur(var(--glass-blur)) saturate(160%);
+    border:1px solid var(--glass-border);box-shadow:0 12px 40px -16px rgba(0,0,0,0.5);
+  }
+  .nav .brand{font-family:'Fraunces',serif;font-weight:600;font-size:22px;color:var(--accent);}
+  .nav nav{display:flex;gap:28px;font-size:13px;}
+  .nav nav a{color:rgba(255,255,255,0.82);}
+  .nav nav a.cur{color:var(--accent);}
+  .nav .book{background:var(--accent);color:#1a1200;font-weight:700;font-size:13px;padding:11px 22px;border-radius:999px;}
+  @media(max-width:820px){.nav nav{display:none;}}
+
+  .wrap{max-width:1100px;margin:0 auto;padding:170px 5vw 100px;display:grid;grid-template-columns:1fr 1fr;gap:60px;}
+  .side .label{font-size:12px;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent);margin-bottom:18px;}
+  .side h1{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(34px,4.6vw,54px);line-height:1.1;}
+  .side p{margin-top:20px;font-size:15px;color:rgba(255,255,255,0.65);line-height:1.65;max-width:400px;}
+  .infolist{margin-top:40px;}
+  .infolist .row{padding:16px 0;border-top:1px solid rgba(255,255,255,0.1);font-size:13.5px;color:rgba(255,255,255,0.75);}
+  .infolist .row span{display:block;font-size:11px;letter-spacing:0.1em;text-transform:uppercase;color:rgba(255,255,255,0.4);margin-bottom:6px;}
+
+  .glass-card{
+    background:var(--glass-bg);backdrop-filter:blur(var(--glass-blur)) saturate(160%);-webkit-backdrop-filter:blur(var(--glass-blur)) saturate(160%);
+    border:1px solid var(--glass-border);border-top:1px solid rgba(255,255,255,0.5);border-radius:10px;padding:40px;align-self:start;
+  }
+  .whatsapp-btn{display:flex;align-items:center;justify-content:center;gap:10px;background:#25D366;color:#06210f;font-weight:700;font-size:15px;padding:16px;border-radius:999px;width:100%;margin-bottom:22px;}
+  .divider{text-align:center;font-size:11px;color:rgba(255,255,255,0.4);letter-spacing:0.12em;margin:0 0 22px;text-transform:uppercase;}
+  form{display:flex;flex-direction:column;gap:12px;}
+  form .row2{display:grid;grid-template-columns:1fr 1fr;gap:12px;}
+  input,select{background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.2);border-radius:6px;padding:13px 14px;color:#fff;font-size:13.5px;font-family:'Manrope',sans-serif;}
+  input::placeholder{color:rgba(255,255,255,0.45);}
+  form button{margin-top:4px;background:var(--accent);color:#1a1200;font-weight:700;font-size:14px;padding:15px;border-radius:999px;border:none;cursor:pointer;}
+  .hint{font-size:11.5px;color:rgba(255,255,255,0.45);margin-top:2px;}
+  .email-link{display:block;text-align:center;margin-top:18px;font-size:13px;color:rgba(255,255,255,0.65);}
+  @media(max-width:860px){.wrap{grid-template-columns:1fr;}}
+
+  footer{padding:50px 5vw;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12px;color:rgba(255,255,255,0.5);border-top:1px solid rgba(255,255,255,0.1);}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="brand">iNjongozam</div>
+  <nav>
+    <a href="Services.html">Services</a>
+    <a href="Gallery.html">Gallery</a>
+    <a href="Equipment.html">Equipment</a>
+    <a href="Shop.html">Shop</a>
+    <a class="cur" href="#">Contact</a>
+  </nav>
+  <a class="book" id="nav-book" href="#">Book Here</a>
+</header>
+
+<div class="wrap">
+  <div class="side">
+    <div class="label">Get in touch</div>
+    <h1>Let's talk about your shoot.</h1>
+    <p>On mobile, WhatsApp is the fastest way to reach us — we respond there first. On desktop, use the form and we'll reach out as soon as we're able.</p>
+    <div class="infolist">
+      <div class="row"><span>WhatsApp</span>+27 71 317 7244</div>
+      <div class="row"><span>Email</span>info@injongozam.co.za</div>
+      <div class="row"><span>Instagram</span>@injongozam</div>
+      <div class="row"><span>Based in</span>Cape Town &amp; Eastern Cape, South Africa</div>
+    </div>
+  </div>
+
+  <div class="glass-card">
+    <a class="whatsapp-btn" id="panel-book" href="#">Book on WhatsApp</a>
+    <div class="divider">or send us your details</div>
+    <form id="leadForm">
+      <div class="row2">
+        <input type="text" placeholder="Name" required>
+        <input type="text" placeholder="Surname" required>
+      </div>
+      <input type="tel" placeholder="WhatsApp phone number" required>
+      <select required>
+        <option value="" disabled selected>Select a service</option>
+        <option>Portrait Photography</option>
+        <option>Wedding &amp; Event Photography</option>
+        <option>Videography &amp; Cinematography</option>
+        <option>Indoor Drone Fly-Through Tours</option>
+        <option>Aerial Photography</option>
+        <option>Aerial Video</option>
+        <option>Aerial Event Coverage</option>
+        <option>Real Estate Marketing</option>
+      </select>
+      <button type="submit">Send — we'll reach out ASAP</button>
+      <div class="hint">Mockup only: submits via your email client for now. Final build wires this to a real form handler that emails you directly.</div>
+    </form>
+    <a class="email-link" href="mailto:info@injongozam.co.za">or email info@injongozam.co.za directly</a>
+  </div>
+</div>
+
+<footer>
+  <div>© iNjongozam. All rights reserved.</div>
+  <div>@injongozam · Cape Town &amp; Eastern Cape, South Africa</div>
+</footer>
+
+<script>
+  const waNumber = '27713177244';
+  const waMessage = encodeURIComponent("Hi iNjongozam! I'd like to book a shoot — can you help me with availability?");
+  const waLink = `https://api.whatsapp.com/send?phone=${waNumber}&text=${waMessage}`;
+  ['nav-book','panel-book'].forEach(id => {
+    const el = document.getElementById(id);
+    el.setAttribute('href', waLink);
+    el.setAttribute('target', '_blank');
+  });
+  document.getElementById('leadForm').addEventListener('submit', (e) => {
+    e.preventDefault();
+    const inputs = e.target.querySelectorAll('input, select');
+    const [name, surname, phone] = [inputs[0].value, inputs[1].value, inputs[2].value];
+    const service = inputs[3].value;
+    const subject = encodeURIComponent(`New booking enquiry — ${service}`);
+    const body = encodeURIComponent(`Name: ${name} ${surname}\nWhatsApp: ${phone}\nService: ${service}`);
+    window.location.href = `mailto:info@injongozam.co.za?subject=${subject}&body=${body}`;
+  });
+</script>
+
+</body>
+</html>

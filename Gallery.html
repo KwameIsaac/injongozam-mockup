@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>iNjongozam — Gallery</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#0c0d0a;--accent:#c9a24b;--glass-bg:rgba(10,12,8,0.38);--glass-border:rgba(255,255,255,0.22);--glass-blur:18px;}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html,body{background:var(--ink);color:#fff;font-family:'Manrope',system-ui,sans-serif;}
+  img{display:block;max-width:100%;}
+  a{color:inherit;text-decoration:none;}
+
+  header.nav{
+    position:fixed;top:18px;left:5vw;right:5vw;z-index:50;display:flex;justify-content:space-between;align-items:center;
+    padding:14px 24px;border-radius:20px;background:var(--glass-bg);
+    backdrop-filter:blur(var(--glass-blur)) saturate(160%);-webkit-backdrop-filter:blur(var(--glass-blur)) saturate(160%);
+    border:1px solid var(--glass-border);box-shadow:0 12px 40px -16px rgba(0,0,0,0.5);
+  }
+  .nav .brand{font-family:'Fraunces',serif;font-weight:600;font-size:22px;color:var(--accent);}
+  .nav nav{display:flex;gap:28px;font-size:13px;}
+  .nav nav a{color:rgba(255,255,255,0.82);}
+  .nav nav a.cur{color:var(--accent);}
+  .nav .book{background:var(--accent);color:#1a1200;font-weight:700;font-size:13px;padding:11px 22px;border-radius:999px;}
+  @media(max-width:820px){.nav nav{display:none;}}
+
+  .pagehead{padding:170px 5vw 60px;max-width:760px;}
+  .pagehead .label{font-size:12px;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent);margin-bottom:18px;}
+  .pagehead h1{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(36px,5.2vw,62px);}
+  .pagehead p{margin-top:20px;font-size:15px;color:rgba(255,255,255,0.65);line-height:1.6;max-width:580px;}
+
+  .choices{max-width:1200px;margin:40px auto 100px;padding:0 5vw;display:grid;grid-template-columns:1fr 1fr;gap:28px;}
+  .choice-card{
+    position:relative;height:60vh;min-height:420px;border-radius:10px;overflow:hidden;
+    border:1px solid rgba(255,255,255,0.14);display:flex;align-items:flex-end;
+  }
+  .choice-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s ease;}
+  .choice-card:hover img{transform:scale(1.05);}
+  .choice-card .scrim{position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(0,0,0,0.85) 100%);}
+  .choice-card .inner{position:relative;z-index:2;padding:40px;width:100%;}
+  .choice-card .label{font-size:12px;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent);margin-bottom:14px;}
+  .choice-card h2{font-family:'Fraunces',serif;font-weight:400;font-size:clamp(26px,3.4vw,38px);margin-bottom:12px;}
+  .choice-card p{font-size:13.5px;color:rgba(255,255,255,0.72);max-width:380px;margin-bottom:24px;line-height:1.55;}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:999px;font-size:13px;font-weight:700;background:var(--accent);color:#1a1200;}
+  @media(max-width:860px){.choices{grid-template-columns:1fr;}}
+
+  footer{padding:50px 5vw;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12px;color:rgba(255,255,255,0.5);border-top:1px solid rgba(255,255,255,0.1);}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="brand">iNjongozam</div>
+  <nav>
+    <a href="Services.html">Services</a>
+    <a class="cur" href="#">Gallery</a>
+    <a href="Equipment.html">Equipment</a>
+    <a href="Shop.html">Shop</a>
+    <a href="Contact.html">Contact</a>
+  </nav>
+  <a class="book" id="nav-book" href="#">Book Here</a>
+</header>
+
+<div class="pagehead">
+  <div class="label">A look at the work</div>
+  <h1>Gallery</h1>
+  <p>Two collections, two purposes — browse the full portfolio to see the range of our work, or shop curated prints available for sale.</p>
+</div>
+
+<div class="choices">
+  <a class="choice-card" href="#">
+    <img src="https://www.injongozam.co.za/wp-content/uploads/2024/10/DSC_0199-scaled.jpg">
+    <div class="scrim"></div>
+    <div class="inner">
+      <div class="label">Browse</div>
+      <h2>Portfolio</h2>
+      <p>The full body of work — portraits, weddings, events, video and aerial shoots. See the range before you book.</p>
+      <span class="btn" id="book-1">Book Here</span>
+    </div>
+  </a>
+  <a class="choice-card" href="Shop.html">
+    <img src="https://www.injongozam.co.za/wp-content/uploads/2025/01/Copy-of-32-scaled.webp">
+    <div class="scrim"></div>
+    <div class="inner">
+      <div class="label">Shop</div>
+      <h2>Art Prints</h2>
+      <p>A curated selection of favourites, printed and available to buy — separate from the portfolio above.</p>
+      <span class="btn">Visit Shop</span>
+    </div>
+  </a>
+</div>
+
+<footer>
+  <div>© iNjongozam. All rights reserved.</div>
+  <div>@injongozam · Cape Town &amp; Eastern Cape, South Africa</div>
+</footer>
+
+<script>
+  const waNumber = '27713177244';
+  const waMessage = encodeURIComponent("Hi iNjongozam! I'd like to book a shoot — can you help me with availability?");
+  const waLink = `https://api.whatsapp.com/send?phone=${waNumber}&text=${waMessage}`;
+  ['nav-book','book-1'].forEach(id => {
+    const el = document.getElementById(id);
+    el.setAttribute('href', waLink);
+    el.setAttribute('target', '_blank');
+  });
+</script>
+
+</body>
+</html>

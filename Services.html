@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>iNjongozam — Services</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,600;1,9..144,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0c0d0a; --paper:#f4f1ea; --accent:#c9a24b;
+    --glass-bg:rgba(10,12,8,0.38); --glass-bg-strong:rgba(10,12,8,0.55);
+    --glass-border:rgba(255,255,255,0.22); --glass-blur:18px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html,body{background:var(--ink);color:#fff;font-family:'Manrope',system-ui,sans-serif;-webkit-font-smoothing:antialiased;}
+  img{display:block;max-width:100%;}
+  a{color:inherit;text-decoration:none;}
+
+  header.nav{
+    position:fixed;top:18px;left:5vw;right:5vw;z-index:50;
+    display:flex;justify-content:space-between;align-items:center;
+    padding:14px 24px;border-radius:20px;
+    background:var(--glass-bg);backdrop-filter:blur(var(--glass-blur)) saturate(160%);
+    -webkit-backdrop-filter:blur(var(--glass-blur)) saturate(160%);
+    border:1px solid var(--glass-border);box-shadow:0 12px 40px -16px rgba(0,0,0,0.5);
+  }
+  .nav .brand{font-family:'Fraunces',serif;font-weight:600;font-size:22px;color:var(--accent);}
+  .nav nav{display:flex;gap:28px;font-size:13px;}
+  .nav nav a{color:rgba(255,255,255,0.82);}
+  .nav nav a.cur{color:var(--accent);}
+  .nav .book{background:var(--accent);color:#1a1200;font-weight:700;font-size:13px;padding:11px 22px;border-radius:999px;}
+  @media(max-width:820px){.nav nav{display:none;}}
+
+  .pagehead{padding:170px 5vw 70px;max-width:760px;}
+  .pagehead .label{font-size:12px;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent);margin-bottom:18px;}
+  .pagehead h1{font-family:'Fraunces',serif;font-weight:300;font-size:clamp(36px,5.2vw,62px);}
+  .pagehead p{margin-top:20px;font-size:15px;color:rgba(255,255,255,0.65);line-height:1.6;max-width:580px;}
+
+  .group-label{padding:0 5vw;max-width:1200px;margin:50px auto 0;font-size:13px;letter-spacing:0.14em;text-transform:uppercase;color:rgba(255,255,255,0.45);border-top:1px solid rgba(255,255,255,0.12);padding-top:30px;}
+  .group-label:first-of-type{border-top:none;margin-top:10px;}
+
+  .srow{
+    max-width:1200px;margin:0 auto;padding:46px 5vw;display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;
+    border-bottom:1px solid rgba(255,255,255,0.08);
+  }
+  .srow.flip .media{order:2;}
+  .srow .media{border-radius:8px;overflow:hidden;height:360px;border:1px solid rgba(255,255,255,0.12);}
+  .srow .media img{width:100%;height:100%;object-fit:cover;}
+  .srow .n{font-size:12px;color:var(--accent);letter-spacing:0.1em;margin-bottom:16px;}
+  .srow h2{font-family:'Fraunces',serif;font-weight:500;font-size:clamp(24px,3vw,34px);margin-bottom:18px;}
+  .srow p.desc{font-size:14.5px;line-height:1.7;color:rgba(255,255,255,0.72);margin-bottom:20px;}
+  .srow ul{list-style:none;margin-bottom:26px;}
+  .srow ul li{font-size:13.5px;color:rgba(255,255,255,0.6);padding:6px 0;padding-left:18px;position:relative;}
+  .srow ul li::before{content:"—";position:absolute;left:0;color:var(--accent);}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:999px;font-size:13px;font-weight:700;background:var(--accent);color:#1a1200;}
+  @media(max-width:860px){.srow{grid-template-columns:1fr;} .srow.flip .media{order:0;}}
+
+  footer{padding:50px 5vw;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:12px;color:rgba(255,255,255,0.5);border-top:1px solid rgba(255,255,255,0.1);margin-top:60px;}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="brand">iNjongozam</div>
+  <nav>
+    <a class="cur" href="#">Services</a>
+    <a href="#">Gallery</a>
+    <a href="#">Equipment</a>
+    <a href="#">Shop</a>
+    <a href="#">Contact</a>
+  </nav>
+  <a class="book" id="nav-book" href="#">Book Here</a>
+</header>
+
+<div class="pagehead">
+  <div class="label">What we do</div>
+  <h1>Services</h1>
+  <p>Every service below, in one place — pricing and availability discussed when you reach out. No separate detail pages: what you see here is the full picture.</p>
+</div>
+
+<div class="group-label">Photography</div>
+
+<div class="srow">
+  <div class="media"><img src="https://www.injongozam.co.za/wp-content/uploads/2025/01/Copy-of-32-scaled.webp"></div>
+  <div>
+    <div class="n">01</div>
+    <h2>Portrait Photography</h2>
+    <p class="desc">From individual portraits to family sessions and professional headshots, our portrait photography captures genuine expression and personality. Shot in-studio or on location, every session is tailored to deliver images that feel natural, polished, and true to you.</p>
+    <ul>
+      <li>Individual &amp; family portraits</li>
+      <li>Professional headshots</li>
+      <li>Studio or on-location</li>
+      <li>Fast turnaround, digital delivery</li>
+    </ul>
+    <a class="btn" href="#">Book Here</a>
+  </div>
+</div>
+
+<div class="srow flip">
+  <div class="media"><img src="https://www.injongozam.co.za/wp-content/uploads/2025/01/Copy-of-61-scaled.webp"></div>
+  <div>
+    <div class="n">02</div>
+    <h2>Wedding &amp; Event Photography</h2>
+    <p class="desc">Your wedding day deserves to be remembered in full — from the quiet morning moments to the dance floor at midnight. We cover weddings and events with an unobtrusive eye, delivering a complete visual story you'll treasure for years.</p>
+    <ul>
+      <li>Full-day wedding coverage</li>
+      <li>Corporate &amp; private events</li>
+      <li>Candid + posed coverage</li>
+      <li>Online gallery delivery</li>
+    </ul>
+    <a class="btn" href="#">Book Here</a>
+  </div>
+</div>
+
+<div class="srow">
+  <div class="media"><img src="https://www.injongozam.co.za/wp-content/uploads/2025/01/Copy-of-91-scaled.webp"></div>
+  <div>
+    <div class="n">03</div>
+    <h2>Videography &amp; Cinematography</h2>
+    <p class="desc">Beyond stills, we bring your story to life in motion. From promotional content to event highlights and personal projects, our videography and cinematography services are crafted to engage, inform, and leave a lasting impression.</p>
+    <ul>
+      <li>Event highlight reels</li>
+      <li>Promotional &amp; brand video</li>
+      <li>Interviews &amp; testimonials</li>
+      <li>Raw footage or full edit</li>
+    </ul>
+    <a class="btn" href="#">Book Here</a>
+  </div>
+</div>
+
+<div class="group-label">Aerial &amp; Drone</div>
+
+<div class="srow">
+  <div class="media"><img src="https://www.injongozam.co.za/wp-content/uploads/2024/10/DSC_0307-1-scaled.jpg"></div>
+  <div>
+    <div class="n">04</div>
+    <h2>Indoor Drone Fly-Through Tours</h2>
+    <p class="desc">Indoor drone fly-through tours offer a unique, immersive experience beyond traditional footage — navigating through spaces like universities, offices, hotels, and local businesses. These flights not only showcase intricate details but also convey a sense of presence that static images or standard video can't achieve. From a marketing perspective, indoor drone tours can effectively highlight a brand's offerings and attract potential customers.</p>
+    <ul>
+      <li>Universities, offices &amp; hotels</li>
+      <li>Local businesses &amp; retail</li>
+      <li>Prop-guarded indoor flying</li>
+      <li>Marketing-ready footage</li>
+    </ul>
+    <a class="btn" href="#">Book Here</a>
+  </div>
+</div>
+
+<div class="srow flip">
+  <div class="media"><img src="https://www.injongozam.co.za/wp-content/uploads/2024/10/DSC_0229-1-scaled.jpg"></div>
+  <div>
+    <div class="n">05</div>
+    <h2>Aerial Photography</h2>
+    <p class="desc">High-quality aerial photography using industry-leading drone camera technology, shot to capture rich detail and balanced, realistic perspectives from above. Whether it's a property, an event, or a landscape, aerial stills add a dimension your regular photography can't reach.</p>
+    <ul>
+      <li>High-resolution aerial stills</li>
+      <li>HDR capture</li>
+      <li>JPEG/RAW delivery</li>
+      <li>Fast turnaround</li>
+    </ul>
+    <a class="btn" href="#">Book Here</a>
+  </div>
+</div>
+
+<div class="srow">
+  <div class="media"><img src="https://www.injongozam.co.za/wp-content/uploads/2024/10/DSC_0163-scaled.jpg"></div>
+  <div>
+    <div class="n">06</div>
+    <h2>Aerial Video</h2>
+    <p class="desc">Add a cinematic dimension to any video with professional aerial footage. Whether it's for social media, a promotional reel, or a full production, aerial perspectives give your video a scale and polish that ground-level shots can't match.</p>
+    <ul>
+      <li>4K cinematic footage</li>
+      <li>Social &amp; promotional content</li>
+      <li>Raw footage or full edit</li>
+      <li>Custom shot planning</li>
+    </ul>
+    <a class="btn" href="#">Book Here</a>
+  </div>
+</div>
+
+<div class="srow flip">
+  <div class="media"><img src="https://www.injongozam.co.za/wp-content/uploads/2024/10/DSC_0082.2-1-scaled.jpg"></div>
+  <div>
+    <div class="n">07</div>
+    <h2>Aerial Event Coverage</h2>
+    <p class="desc">Capture your event from above as well as on the ground — weddings, corporate functions, festivals, and sporting events covered from multiple altitudes and angles for a complete visual record.</p>
+    <ul>
+      <li>Weddings &amp; corporate events</li>
+      <li>Festivals &amp; sporting events</li>
+      <li>Multiple altitudes &amp; angles</li>
+      <li>Combined with ground coverage</li>
+    </ul>
+    <a class="btn" href="#">Book Here</a>
+  </div>
+</div>
+
+<div class="srow">
+  <div class="media"><img src="https://www.injongozam.co.za/wp-content/uploads/2024/10/DSC_0656-1-scaled.jpg"></div>
+  <div>
+    <div class="n">08</div>
+    <h2>Real Estate Marketing</h2>
+    <p class="desc">Give your listing the edge it needs with a full aerial and visual package: exterior aerial imagery, indoor fly-throughs, and professional interior photo/video — all delivered ready for your listing, website, or social promotion.</p>
+    <ul>
+      <li>Exterior aerial imagery</li>
+      <li>Indoor drone fly-throughs</li>
+      <li>Interior photo/video</li>
+      <li>Listing-ready delivery</li>
+    </ul>
+    <a class="btn" href="#">Book Here</a>
+  </div>
+</div>
+
+<footer>
+  <div>© iNjongozam. All rights reserved.</div>
+  <div>@injongozam · Cape Town &amp; Eastern Cape, South Africa</div>
+</footer>
+
+<script>
+  const waNumber = '27713177244';
+  const waMessage = encodeURIComponent("Hi iNjongozam! I'd like to book a shoot — can you help me with availability?");
+  const waLink = `https://api.whatsapp.com/send?phone=${waNumber}&text=${waMessage}`;
+  document.querySelectorAll('.btn, #nav-book').forEach(el => {
+    el.setAttribute('href', waLink);
+    el.setAttribute('target', '_blank');
+  });
+</script>
+
+</body>
+</html>
